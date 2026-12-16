@@ -120,7 +120,7 @@ The interactive dashboard presents customer behavior and shopping performance in
 
 **Dashboard Preview:**
 
-![Customer Behavior Dashboard](images/customer_behavior_dashboard.png)
+![Customer Behavior Dashboard](C:\Users\LAVYANA V.T\OneDrive\Pictures\Screenshots)
 
 ## 6. Key Results & Insights
 
