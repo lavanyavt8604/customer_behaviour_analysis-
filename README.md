@@ -118,8 +118,6 @@ The interactive dashboard presents customer behavior and shopping performance in
 - Revenue and sales by age group.
 - Interactive category and customer filters.
 
-**Dashboard Preview:**
-
 ### Dashboard Preview
 
 ![Customer Behavior Dashboard](customer_behavior_dashboard.png)
